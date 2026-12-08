@@ -84,7 +84,7 @@ function draw(){
   ca.left=-W/2/Kz;ca.right=W/2/Kz;ca.top=Hh/2/Kz;ca.bottom=-Hh/2/Kz;ca.updateProjectionMatrix();
   ext=HUB.map((b,i)=>i<4?eo(cl((A-.2-.1*i)/.4)):eo(cl((A-.55-.07*(i-4))/.3)));
   HUB.forEach((b,i)=>{meshes[i].visible=i<4||ext[i]>.01;meshes[i].scale.set(b.x1-b.x0,Math.max(.004,b.h*ext[i]),b.z1-b.z0)});
-  sign.visible=debug&&ext[0]>.95;sign.position.y=SC[0].h*ext[0]+.004;
+  sign.visible=ex[0]>.95;sign.position.y=SC[0].h*ext[0]+.004;
   /* the shadow frustum grows with the view, so shadows reach the screen edges at any zoom */
   {const e=cl(Math.hypot(W,Hh)/2/Kz*1.15+3,8,45);if(Math.abs(e-shE)>.4){shE=e;const c=sun.shadow.camera;Object.assign(c,{left:-e,right:e,top:e,bottom:-e,far:e*6+60});c.updateProjectionMatrix()}}
   sun.position.set(cam.x+LV.x*(shE*2+10),LV.y*(shE*2+10),cam.z+LV.z*(shE*2+10));sun.target.position.set(cam.x,0,cam.z);floor.position.set(cam.x,0,cam.z);
