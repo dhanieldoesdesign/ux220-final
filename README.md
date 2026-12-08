@@ -15,4 +15,9 @@ Visitors see none of this.
 ## AI Disclosure
 
 The webpage was generated with AI (Claude Sonnet 5.5)
-The concept, level design, initial web design, and all text in the webpage was made  by me
+
+The concept, level design, initial web design, and all text in the webpage was made by me
+
+## Other
+
+The player model was created by me, modelled, textured, and animated in BlockBench.
