@@ -1,13 +1,10 @@
 # Projects
 
-Placeholder text for **section 2** (`content/section-2.md`).
+## Project two: Graphics Mockup for a fictional music festival
 
-## Project one
+> For an individual course deliverable, an exploration of 30 poster designs. Expressing iterative design whilst maintaining cohesion between designs.
 
-A sentence or two about the first project, what it does and what you built.
+## Project one: Figma Mockup for a Laurier Makerspace Station
 
-## Project two
-
-Another short description. Add [links](https://example.com) to demos or code.
-
-> Tip: images work too, using `![alt text](path/to/image.png)`.
+> For a group delivarble, a Figma Mockup of a Laurier Makerspace Station.
+![alt text](path/to/image.png)
