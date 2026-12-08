@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Level Editor</title>
+<meta name="claude:search" content="A grid-based level editor for the portfolio game. Pick tools and elements, paint blocks, crates, doors, wires, gates, lamps and checkpoints, dig the ground, preview the logic, then test or upload the level. Retro pixel-art interface.">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+<header>
+  <button id="back" hidden>Back to portfolio</button>
+  <h1 class="px">LEVEL EDITOR</h1>
+  <input type="text" id="name" aria-label="Level name" maxlength="40">
+  <button id="new">New</button>
+  <label class="btn">Open<input type="file" id="open" accept=".json,application/json" hidden></label>
+  <button id="save">Download .json</button>
+  <button id="json">JSON…</button>
+  <span class="sp"></span>
+  <button id="sim" aria-pressed="false" title="Click buttons to see wires, gates, lamps and doors react">Simulate power</button>
+  <button id="undo">Undo</button>
+  <button id="test" class="go" title="Play this level in the portfolio right now (not saved)">Test in portfolio</button>
+  <button id="up" class="up" title="Send this level to the portfolio and keep it there">Upload to portfolio</button>
+</header>
+<main>
+  <aside id="left">
+    <h2 class="px">TOOLS</h2><div class="tools" id="tools"></div>
+    <h2 class="px">PLACE AT LEVEL</h2><div class="lvls" id="lvls"></div><p class="hint" style="margin:-.6rem 0 1rem">Below 0 digs a pit under what you place (1 level = 1 unit, down to -4).</p>
+    <h2 class="px">ELEMENTS</h2><div class="tools" id="els"></div>
+    <p class="hint">Click or drag to paint. Right-drag, Space-drag or the Pan tool moves the view. Wheel zooms. Ctrl+Z undoes. One cell is half of a home cube. Hold Shift and drag to size a block, crate, door, hologram, button or erase to an area; Alt while placing stacks on top of a block or door. R rotates gates. The Ground plane tab (bottom right) shows only the dug-out floor.</p>
+  </aside>
+  <div id="stage"><canvas id="cv"></canvas><div id="vtabs" role="tablist"><button data-v="level" aria-pressed="true">Level</button><button data-v="ground" aria-pressed="false">Ground plane</button></div></div>
+  <aside id="right"><h2 class="px" id="ptitle">PROPERTIES</h2><div id="props"></div></aside>
+</main>
+<footer id="foot"></footer>
+<div id="ov" hidden><div class="b">
+  <strong>Level JSON</strong>
+  <textarea id="ta" spellcheck="false"></textarea>
+  <div class="row"><button id="ovApply">Load this JSON</button><button id="ovCopy">Copy</button><button id="ovClose">Close</button></div>
+</div></div>
+<script src="js/editor-data.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/editor-state.js"></script>
+<script src="js/editor-props.js"></script>
+<script src="js/editor-edit.js"></script>
+<script src="js/editor-draw.js"></script>
+<script src="js/editor-clip.js"></script>
+<script src="js/editor-input.js"></script>
+<script src="js/editor-io.js"></script>
+<script src="js/editor-gate.js"></script>
+</body>
+</html>

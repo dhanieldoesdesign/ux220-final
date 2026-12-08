@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio</title>
+<meta name="claude:search" content="An interactive portfolio page: four coloured squares that expand on hover, each showing its own text, then a prompt to explore a 3D isometric world. Walk a small pink character around, push crates, press buttons, dig through floors, and edit levels in a built-in level editor. Pixel-art look; resembles a retro puzzle platformer.">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/content.css">
+</head>
+<body>
+<div id="grid"></div>
+<div id="hero" data-s="welcome">
+  <div class="w"><h1>WELCOME</h1><p>HOVER OVER A SQUARE TO LEARN MORE</p></div>
+  <div class="e"><h1>EXPLORE MORE?</h1><button class="key" id="rk" aria-label="Press R to explore">R</button></div>
+</div>
+<div id="world">
+  <canvas id="cv"></canvas>
+  <div id="vig"></div>
+  <div id="lvui" class="ui"><label class="key wide">LOAD LEVEL<input type="file" id="lvf" accept=".json,application/json" hidden></label><button class="key wide" id="lvx">CLEAR LEVEL</button><button class="key wide" id="lve">EDIT LEVELS</button><button class="key wide" id="rstui">RESET PUZZLE (Q)</button></div>
+  <div id="pad" class="ui"><button class="key" data-k="w">W</button><button class="key" data-k="a">A</button><button class="key" data-k="s">S</button><button class="key" data-k="d">D</button><button class="key jump" data-k=" ">SPACE</button></div>
+</div>
+<div id="rhint"><span>EXPLORE MORE</span><button class="key" id="rk2" aria-label="Press R to explore">R</button></div>
+<div id="edwrap" hidden><iframe id="edf" title="Level editor"></iframe></div>
+<div id="toast"></div><div id="cpp"><b>E</b><span></span></div>
+<div id="dbg">DEBUG MODE - ALT+P TO TURN OFF</div>
+<div id="holoui" aria-live="polite"><p></p></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<!-- text content -->
+<script src="js/markdown.js"></script>
+<!-- page + 3D world -->
+<script src="js/home.js"></script>
+<script src="js/content.js"></script>
+<script src="js/debug.js"></script>
+<script src="js/input.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/player-data.js"></script>
+<script src="js/player.js"></script>
+<script src="js/world.js"></script>
+<script src="js/level-core.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/level.js"></script>
+<script src="js/ground.js"></script>
+<script src="js/xray.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/loop.js"></script>
+<script src="js/transitions.js"></script>
+</body>
+</html>
+
+</body></html>

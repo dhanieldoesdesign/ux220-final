@@ -1,0 +1,66 @@
+{
+ "version": 2,
+ "cell": 0.5,
+ "name": "Default level",
+ "spawn": null,
+ "zones": [],
+ "ground": [],
+ "items": [
+  {
+   "t": "holo",
+   "x": -3,
+   "z": 6,
+   "w": 1,
+   "d": 1,
+   "s": 0.6,
+   "text": "WELCOME! THIS IS THE DEFAULT LEVEL. REPLACE levels/default.json WITH YOUR OWN.",
+   "face": "z",
+   "auto": true,
+   "st": 0
+  },
+  {
+   "t": "block",
+   "x": 3,
+   "z": 6,
+   "w": 2,
+   "d": 2,
+   "h": 0.5,
+   "c": "white",
+   "st": 0
+  },
+  {
+   "t": "block",
+   "x": 5,
+   "z": 6,
+   "w": 2,
+   "d": 2,
+   "h": 1,
+   "c": "white",
+   "st": 0
+  },
+  {
+   "t": "crate2",
+   "x": -3,
+   "z": 9,
+   "w": 1,
+   "d": 1,
+   "h": 0.5,
+   "st": 0
+  },
+  {
+   "t": "crate2",
+   "x": -2,
+   "z": 9,
+   "w": 1,
+   "d": 1,
+   "h": 0.5,
+   "st": 0
+  },
+  {
+   "t": "checkpoint",
+   "x": 8,
+   "z": 9,
+   "st": 0
+  }
+ ]
+}
