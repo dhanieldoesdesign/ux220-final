@@ -42,6 +42,7 @@ const ovl=(a,b)=>a.x0<b.x1-1e-4&&a.x1>b.x0+1e-4&&a.z0<b.z1-1e-4&&a.z1>b.z0+1e-4;
 /* what a thing rests on: the highest solid whose base is below it (or level with it and "earlier" in the stack) under its footprint */
 function supOf(r){let s=floorH(r);
   for(const o of SC){if(o===r||!ovl(o,r))continue;
+   if(!r.sol&&o.crate)continue;
     const dy=o.y0-r.y0,under=dy<-.005||(Math.abs(dy)<=.005&&((o.st??-1)<r.st||(o.door&&r.sol&&!r.door)));
     if(under)s=Math.max(s,o.y0+o.h)}
   return s}
