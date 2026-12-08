@@ -7,4 +7,4 @@
 ## Project one: Figma Mockup for a Laurier Makerspace Station
 
 > For a group delivarble, a Figma Mockup of a Laurier Makerspace Station.
-![alt text](path/to/image.png)
+![Figma Mockup of a Laurier Makerspace Station](img/section2.png)
