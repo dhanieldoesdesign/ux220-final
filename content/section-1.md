@@ -1,9 +1,6 @@
 # About me
 
-This is placeholder text for **section 1**. Edit `content/section-1.md` to change it.
+Hey! I'm Dhaniel. I'm a 2nd year UX Design Student at Wilfrid Laurier University. I spend most of my time designing and playing video games, as well as designing assets for some of them. 
 
-Write a short introduction here: who you are, what you do and what you care about.
-
-- Based in: *your city*
-- Working on: *your current project*
-- Say hello: [your@email.com](mailto:your@email.com)
+- Working on: *A TBA Roguelite, with a small team of professionals*
+- Say hello: [contact.dhanieldoesdesign@egmail.com](mailto:contact.dhanieldoesdesign@email.com) (Placeholder Email)
